@@ -1,0 +1,559 @@
+{
+  "dataset_info": {
+    "name": "Campaign Copilot dummy creator dataset",
+    "version": "1.0.0",
+    "status": "SIMULATED",
+    "description": "Synthetic test fixtures for Member B's Trend Scout, Campaign Auditor and Budget Optimiser. No real creator identities or measured results are represented.",
+    "currency": "INR",
+    "source": "Synthetic data created from the Spend It Right problem statement; not public creator data.",
+    "important": "All prices, metrics, scores and prediction ranges below are fictional placeholders. Replace prediction fields with Member A's trained-model outputs before making real claims."
+  },
+  "campaign": {
+    "campaign_id": "camp_sunscreen_college_001",
+    "brand": "SunCare Demo",
+    "goal": "Launch a sunscreen for college students and maximise awareness and engagement.",
+    "target_audience": {
+      "age_range": [
+        18,
+        24
+      ],
+      "interests": [
+        "college life",
+        "skincare",
+        "beauty",
+        "outdoor activities"
+      ],
+      "locations": [
+        "India"
+      ]
+    },
+    "preferred_topics": [
+      "sunscreen",
+      "skincare",
+      "college lifestyle",
+      "summer essentials"
+    ],
+    "avoid_topics": [
+      "medical claims",
+      "misleading skincare claims"
+    ],
+    "budget_inr": 1000000,
+    "campaign_duration_days": 30,
+    "objective_metric": "views",
+    "constraints": {
+      "max_budget_share_per_creator": 0.3,
+      "max_posts_per_creator": 3,
+      "min_creators": 3,
+      "max_creators": 8,
+      "allow_flagged_creators": true,
+      "flagged_creator_budget_cap_share": 0.05
+    }
+  },
+  "creators": [
+    {
+      "creator_id": "CR001",
+      "handle_hidden": true,
+      "platform": "Instagram",
+      "follower_count": 185000,
+      "average_views_recent": 42000,
+      "average_engagement_rate": 0.064,
+      "median_views_recent": 39000,
+      "recent_posts_count": 12,
+      "topics": [
+        "skincare",
+        "sunscreen",
+        "beauty"
+      ],
+      "audience_match_score": 0.92,
+      "estimated_price_per_post_inr": 65000,
+      "historical_posts": [
+        {
+          "post_id": "CR001_P01",
+          "topic": "skincare",
+          "views": 41000,
+          "likes": 2800,
+          "comments": 190,
+          "published_days_ago": 48
+        },
+        {
+          "post_id": "CR001_P02",
+          "topic": "sunscreen",
+          "views": 53000,
+          "likes": 3900,
+          "comments": 270,
+          "published_days_ago": 35
+        },
+        {
+          "post_id": "CR001_P03",
+          "topic": "beauty",
+          "views": 38000,
+          "likes": 2400,
+          "comments": 160,
+          "published_days_ago": 21
+        }
+      ],
+      "prediction": {
+        "p10_views": 32000,
+        "p50_views": 44000,
+        "p90_views": 61000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "sunscreen",
+        "growth_score": 0.82,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: sunscreen-related content is assumed to be gaining interest."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.08,
+        "risk_level": "low",
+        "brand_fit_score": 0.94,
+        "flags": [],
+        "reason": "Synthetic metrics appear internally consistent and topics align with the campaign."
+      }
+    },
+    {
+      "creator_id": "CR002",
+      "handle_hidden": true,
+      "platform": "YouTube",
+      "follower_count": 92000,
+      "average_views_recent": 61000,
+      "average_engagement_rate": 0.052,
+      "median_views_recent": 58000,
+      "recent_posts_count": 10,
+      "topics": [
+        "college lifestyle",
+        "daily routine",
+        "skincare"
+      ],
+      "audience_match_score": 0.89,
+      "estimated_price_per_post_inr": 48000,
+      "historical_posts": [
+        {
+          "post_id": "CR002_P01",
+          "topic": "college lifestyle",
+          "views": 56000,
+          "likes": 3100,
+          "comments": 240,
+          "published_days_ago": 55
+        },
+        {
+          "post_id": "CR002_P02",
+          "topic": "skincare",
+          "views": 64000,
+          "likes": 3500,
+          "comments": 310,
+          "published_days_ago": 32
+        },
+        {
+          "post_id": "CR002_P03",
+          "topic": "daily routine",
+          "views": 59000,
+          "likes": 3000,
+          "comments": 220,
+          "published_days_ago": 17
+        }
+      ],
+      "prediction": {
+        "p10_views": 47000,
+        "p50_views": 62000,
+        "p90_views": 81000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "college lifestyle",
+        "growth_score": 0.71,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: student routine content is assumed to have moderate growth."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.11,
+        "risk_level": "low",
+        "brand_fit_score": 0.88,
+        "flags": [],
+        "reason": "Synthetic engagement pattern is consistent with the supplied history."
+      }
+    },
+    {
+      "creator_id": "CR003",
+      "handle_hidden": true,
+      "platform": "Instagram",
+      "follower_count": 510000,
+      "average_views_recent": 76000,
+      "average_engagement_rate": 0.021,
+      "median_views_recent": 72000,
+      "recent_posts_count": 15,
+      "topics": [
+        "fashion",
+        "celebrity",
+        "lifestyle"
+      ],
+      "audience_match_score": 0.48,
+      "estimated_price_per_post_inr": 180000,
+      "historical_posts": [
+        {
+          "post_id": "CR003_P01",
+          "topic": "fashion",
+          "views": 74000,
+          "likes": 900,
+          "comments": 40,
+          "published_days_ago": 44
+        },
+        {
+          "post_id": "CR003_P02",
+          "topic": "lifestyle",
+          "views": 79000,
+          "likes": 1100,
+          "comments": 55,
+          "published_days_ago": 28
+        },
+        {
+          "post_id": "CR003_P03",
+          "topic": "celebrity",
+          "views": 71000,
+          "likes": 850,
+          "comments": 35,
+          "published_days_ago": 13
+        }
+      ],
+      "prediction": {
+        "p10_views": 48000,
+        "p50_views": 74000,
+        "p90_views": 105000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "fashion",
+        "growth_score": 0.42,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: topic growth is assumed to be modest."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.17,
+        "risk_level": "low",
+        "brand_fit_score": 0.43,
+        "flags": [
+          "low_audience_match"
+        ],
+        "reason": "Synthetic audience fit is weak for a student skincare campaign."
+      }
+    },
+    {
+      "creator_id": "CR004",
+      "handle_hidden": true,
+      "platform": "Instagram",
+      "follower_count": 64000,
+      "average_views_recent": 29000,
+      "average_engagement_rate": 0.091,
+      "median_views_recent": 27500,
+      "recent_posts_count": 9,
+      "topics": [
+        "skincare",
+        "college life",
+        "beauty"
+      ],
+      "audience_match_score": 0.95,
+      "estimated_price_per_post_inr": 28000,
+      "historical_posts": [
+        {
+          "post_id": "CR004_P01",
+          "topic": "skincare",
+          "views": 26000,
+          "likes": 2500,
+          "comments": 180,
+          "published_days_ago": 51
+        },
+        {
+          "post_id": "CR004_P02",
+          "topic": "college life",
+          "views": 31000,
+          "likes": 2800,
+          "comments": 230,
+          "published_days_ago": 30
+        },
+        {
+          "post_id": "CR004_P03",
+          "topic": "beauty",
+          "views": 30000,
+          "likes": 2700,
+          "comments": 210,
+          "published_days_ago": 12
+        }
+      ],
+      "prediction": {
+        "p10_views": 22000,
+        "p50_views": 31000,
+        "p90_views": 43000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "skincare",
+        "growth_score": 0.79,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: skincare interest is assumed to be rising."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.06,
+        "risk_level": "low",
+        "brand_fit_score": 0.96,
+        "flags": [],
+        "reason": "Synthetic engagement and audience-fit signals are positive."
+      }
+    },
+    {
+      "creator_id": "CR005",
+      "handle_hidden": true,
+      "platform": "YouTube",
+      "follower_count": 145000,
+      "average_views_recent": 18000,
+      "average_engagement_rate": 0.014,
+      "median_views_recent": 17000,
+      "recent_posts_count": 11,
+      "topics": [
+        "technology",
+        "gaming",
+        "gadgets"
+      ],
+      "audience_match_score": 0.22,
+      "estimated_price_per_post_inr": 72000,
+      "historical_posts": [
+        {
+          "post_id": "CR005_P01",
+          "topic": "gaming",
+          "views": 19000,
+          "likes": 280,
+          "comments": 22,
+          "published_days_ago": 46
+        },
+        {
+          "post_id": "CR005_P02",
+          "topic": "technology",
+          "views": 16000,
+          "likes": 240,
+          "comments": 18,
+          "published_days_ago": 29
+        },
+        {
+          "post_id": "CR005_P03",
+          "topic": "gadgets",
+          "views": 18000,
+          "likes": 260,
+          "comments": 20,
+          "published_days_ago": 11
+        }
+      ],
+      "prediction": {
+        "p10_views": 11000,
+        "p50_views": 18000,
+        "p90_views": 27000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "technology",
+        "growth_score": 0.58,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: topic growth is assumed to be moderate."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.09,
+        "risk_level": "low",
+        "brand_fit_score": 0.2,
+        "flags": [
+          "poor_brand_fit"
+        ],
+        "reason": "Synthetic audience and topic signals do not align with the campaign."
+      }
+    },
+    {
+      "creator_id": "CR006",
+      "handle_hidden": true,
+      "platform": "Instagram",
+      "follower_count": 38000,
+      "average_views_recent": 51000,
+      "average_engagement_rate": 0.118,
+      "median_views_recent": 47000,
+      "recent_posts_count": 7,
+      "topics": [
+        "skincare",
+        "summer",
+        "college lifestyle"
+      ],
+      "audience_match_score": 0.91,
+      "estimated_price_per_post_inr": 22000,
+      "historical_posts": [
+        {
+          "post_id": "CR006_P01",
+          "topic": "skincare",
+          "views": 44000,
+          "likes": 5100,
+          "comments": 390,
+          "published_days_ago": 42
+        },
+        {
+          "post_id": "CR006_P02",
+          "topic": "summer",
+          "views": 56000,
+          "likes": 6500,
+          "comments": 480,
+          "published_days_ago": 25
+        },
+        {
+          "post_id": "CR006_P03",
+          "topic": "college lifestyle",
+          "views": 53000,
+          "likes": 6100,
+          "comments": 420,
+          "published_days_ago": 9
+        }
+      ],
+      "prediction": {
+        "p10_views": 30000,
+        "p50_views": 49000,
+        "p90_views": 78000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "summer",
+        "growth_score": 0.88,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: seasonal summer content is assumed to be growing."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.24,
+        "risk_level": "medium",
+        "brand_fit_score": 0.93,
+        "flags": [
+          "small_history",
+          "high_engagement_check"
+        ],
+        "reason": "Synthetic engagement is high and history is limited; verify before committing large spend."
+      }
+    },
+    {
+      "creator_id": "CR007",
+      "handle_hidden": true,
+      "platform": "Instagram",
+      "follower_count": 270000,
+      "average_views_recent": 260000,
+      "average_engagement_rate": 0.004,
+      "median_views_recent": 240000,
+      "recent_posts_count": 14,
+      "topics": [
+        "general entertainment",
+        "viral trends"
+      ],
+      "audience_match_score": 0.55,
+      "estimated_price_per_post_inr": 150000,
+      "historical_posts": [
+        {
+          "post_id": "CR007_P01",
+          "topic": "viral trends",
+          "views": 250000,
+          "likes": 900,
+          "comments": 35,
+          "published_days_ago": 49
+        },
+        {
+          "post_id": "CR007_P02",
+          "topic": "entertainment",
+          "views": 275000,
+          "likes": 1050,
+          "comments": 42,
+          "published_days_ago": 31
+        },
+        {
+          "post_id": "CR007_P03",
+          "topic": "viral trends",
+          "views": 255000,
+          "likes": 980,
+          "comments": 39,
+          "published_days_ago": 14
+        }
+      ],
+      "prediction": {
+        "p10_views": 140000,
+        "p50_views": 245000,
+        "p90_views": 330000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "viral trends",
+        "growth_score": 0.76,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: viral content is assumed to have short-term growth."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.91,
+        "risk_level": "high",
+        "brand_fit_score": 0.51,
+        "flags": [
+          "engagement_view_mismatch",
+          "low_brand_fit"
+        ],
+        "reason": "Synthetic engagement is unusually low relative to views; investigate rather than treating this as proof of manipulation."
+      }
+    },
+    {
+      "creator_id": "CR008",
+      "handle_hidden": true,
+      "platform": "YouTube",
+      "follower_count": 118000,
+      "average_views_recent": 44000,
+      "average_engagement_rate": 0.047,
+      "median_views_recent": 42000,
+      "recent_posts_count": 8,
+      "topics": [
+        "skincare education",
+        "beauty",
+        "student life"
+      ],
+      "audience_match_score": 0.9,
+      "estimated_price_per_post_inr": 54000,
+      "historical_posts": [
+        {
+          "post_id": "CR008_P01",
+          "topic": "skincare education",
+          "views": 39000,
+          "likes": 1900,
+          "comments": 170,
+          "published_days_ago": 50
+        },
+        {
+          "post_id": "CR008_P02",
+          "topic": "beauty",
+          "views": 47000,
+          "likes": 2300,
+          "comments": 210,
+          "published_days_ago": 27
+        },
+        {
+          "post_id": "CR008_P03",
+          "topic": "student life",
+          "views": 46000,
+          "likes": 2100,
+          "comments": 180,
+          "published_days_ago": 10
+        }
+      ],
+      "prediction": {
+        "p10_views": 31000,
+        "p50_views": 45000,
+        "p90_views": 63000,
+        "model": "dummy_placeholder"
+      },
+      "trend_scout": {
+        "topic": "skincare education",
+        "growth_score": 0.74,
+        "forecast_horizon_days": 21,
+        "reason": "Synthetic signal: educational skincare content is assumed to have steady growth."
+      },
+      "campaign_auditor": {
+        "anomaly_score": 0.12,
+        "risk_level": "low",
+        "brand_fit_score": 0.91,
+        "flags": [],
+        "reason": "Synthetic audience and content signals align with the campaign."
+      }
+    }
+  ]
+}
