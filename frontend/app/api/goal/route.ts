@@ -5,12 +5,14 @@ import { z } from "zod";
 
 import { GoalSchema } from "@/lib/goal-schema";
 import { parseBudget } from "@/lib/budget";
+import { fallbackGoal } from "@/lib/fallback-goal";
 
 const RequestSchema = z.object({
   goal: z.string().trim().min(1).max(4000),
 });
 
 export async function POST(request: Request) {
+  let originalGoal = "";
   try {
     const body = RequestSchema.safeParse(
       await request.json()
@@ -24,6 +26,11 @@ export async function POST(request: Request) {
     }
 
     const { goal } = body.data;
+    originalGoal = goal;
+
+    if (process.env.GOAL_MODE === "rule_based") {
+      return NextResponse.json(fallbackGoal(goal));
+    }
 
     const apiKey = process.env.GEMINI_API_KEY;
     const model = process.env.GEMINI_MODEL;
@@ -138,10 +145,15 @@ Rules:
   } catch (error) {
     console.error("Goal extraction failed:", error);
 
+    if (originalGoal) {
+      return NextResponse.json(
+        fallbackGoal(originalGoal)
+      );
+    }
+
     return NextResponse.json(
       {
-        error:
-          "Unable to understand the campaign. Please try again.",
+        error: "Unable to process the campaign request.",
       },
       { status: 500 }
     );

@@ -17,6 +17,8 @@ type GoalResponse = {
   status: "ready" | "clarification_required";
   goal: ExtractedGoal;
   question?: string;
+  source?: "gemini" | "rule_based";
+  notice?: string;
 };
 
 const money = (value: number) =>
@@ -107,6 +109,7 @@ export default function Home() {
     }
     setError("");
     setGoalResult({
+      ...goalResult,
       status: "ready",
       goal: {
         ...goalResult.goal,
@@ -235,6 +238,16 @@ export default function Home() {
                       Continue
                     </button>
                   </form>
+                </div>
+              )}
+
+              {goalResult?.source === "rule_based" && (
+                <div className="mt-5 rounded-xl border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
+                  <strong>Limited processing mode</strong>
+
+                  <p className="mt-2">
+                    {goalResult.notice}
+                  </p>
                 </div>
               )}
 
