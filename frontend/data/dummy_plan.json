@@ -1,0 +1,149 @@
+{
+  "dataset_info": {
+    "label": "SIMULATED",
+    "is_real_campaign_data": false,
+    "note": "Frontend integration fixture only. Replace all illustrative values with outputs from the Member B planner."
+  },
+  "campaign_id": "CAMP001",
+  "status": "generated",
+  "strategy": "balanced",
+  "campaign_summary": {
+    "objective": "views",
+    "currency": "INR",
+    "total_budget": 1000000,
+    "allocated_budget": 900000,
+    "remaining_budget": 100000,
+    "expected_views": {
+      "p10": 650000,
+      "p50": 850000,
+      "p90": 1100000
+    },
+    "creator_count": 4,
+    "total_posts": 8
+  },
+  "creators": [
+    {
+      "creator_id": "CR001",
+      "platform": "Instagram",
+      "allocated_budget": 180000,
+      "posts": 2,
+      "cost_per_post": 90000,
+      "expected_views": {
+        "p10": 90000,
+        "p50": 120000,
+        "p90": 155000
+      },
+      "risk_level": "low",
+      "brand_fit": "high",
+      "flags": [],
+      "reason": "Strong audience fit and consistent historical performance."
+    },
+    {
+      "creator_id": "CR002",
+      "platform": "YouTube",
+      "allocated_budget": 270000,
+      "posts": 2,
+      "cost_per_post": 135000,
+      "expected_views": {
+        "p10": 150000,
+        "p50": 205000,
+        "p90": 270000
+      },
+      "risk_level": "low",
+      "brand_fit": "high",
+      "flags": [],
+      "reason": "Good topic relevance and a stable view history."
+    },
+    {
+      "creator_id": "CR004",
+      "platform": "Instagram",
+      "allocated_budget": 240000,
+      "posts": 2,
+      "cost_per_post": 120000,
+      "expected_views": {
+        "p10": 170000,
+        "p50": 220000,
+        "p90": 285000
+      },
+      "risk_level": "medium",
+      "brand_fit": "high",
+      "flags": [
+        "Performance has varied across recent posts."
+      ],
+      "reason": "High expected reach and strong brand fit; allocation is limited because performance is less consistent."
+    },
+    {
+      "creator_id": "CR006",
+      "platform": "YouTube",
+      "allocated_budget": 210000,
+      "posts": 2,
+      "cost_per_post": 105000,
+      "expected_views": {
+        "p10": 130000,
+        "p50": 175000,
+        "p90": 230000
+      },
+      "risk_level": "medium",
+      "brand_fit": "medium",
+      "flags": [
+        "Brand fit is acceptable but weaker than the other selected creators."
+      ],
+      "reason": "Adds reach diversification while keeping spend within the campaign constraints."
+    }
+  ],
+  "agent_insights": {
+    "trend_scout": {
+      "trend": "growing",
+      "growth_score": 0.72,
+      "reason": "The campaign topic is showing positive growth in the simulated trend data.",
+      "data_label": "SIMULATED"
+    },
+    "campaign_auditor": {
+      "overall_risk": "medium",
+      "warnings": [
+        {
+          "creator_id": "CR004",
+          "severity": "medium",
+          "message": "Recent performance is variable; keep the allocation limited."
+        },
+        {
+          "creator_id": "CR006",
+          "severity": "medium",
+          "message": "Brand fit is acceptable but not among the strongest candidates."
+        }
+      ],
+      "data_label": "SIMULATED"
+    }
+  },
+  "tradeoffs": [
+    "₹1,00,000 remains unallocated rather than being forced into a weaker or riskier option.",
+    "CR004 receives a limited allocation because its performance is variable.",
+    "CR006 is included for reach diversification despite only medium brand fit."
+  ],
+  "alternatives": [
+    {
+      "strategy": "safe",
+      "allocated_budget": 780000,
+      "remaining_budget": 220000,
+      "expected_views": {
+        "p10": 590000,
+        "p50": 740000,
+        "p90": 900000
+      },
+      "risk_level": "low",
+      "description": "Prioritises lower-risk creators and leaves more budget unused."
+    },
+    {
+      "strategy": "bold",
+      "allocated_budget": 980000,
+      "remaining_budget": 20000,
+      "expected_views": {
+        "p10": 620000,
+        "p50": 980000,
+        "p90": 1350000
+      },
+      "risk_level": "high",
+      "description": "Uses more of the budget for higher-variance creators in pursuit of greater upside."
+    }
+  ]
+}
